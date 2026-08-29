@@ -85,13 +85,9 @@ ___
 
 <h3>📊 GitHub Stats</h3>
 
-<p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=sina-naeemi&show_icons=true&theme=radical&hide_border=true" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sina-naeemi&layout=compact&theme=radical&hide_border=true" />
-</p>
-<!-- <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sina-naeemi&theme=github-dark&hide_border=true"/>
-</p> -->
+<div align="center">
+  <img src="https://github-analytics-incog.vercel.app/api?username=sina-naeemi&theme=github_dark&header=false&profile=false&devscore=false" alt="GitHub Analytics" />
+</div>
 
 ___
 
